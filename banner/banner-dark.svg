@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Taylor'd Wraps on GitHub: What the shop has chosen to share">
-  <title>Taylor'd Wraps on GitHub: What the shop has chosen to share</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Taylor'd Wraps on GitHub: The pages kept for visitors">
+  <title>Taylor'd Wraps on GitHub: The pages kept for visitors</title>
   <style>
     .sheen { animation: squeegee 6.5s cubic-bezier(.6,.05,.3,1) infinite; }
     .orb1 { animation: drift1 14s ease-in-out infinite alternate; }
@@ -42,7 +42,7 @@
   <rect x="60" y="142" width="520" height="8" rx="4" fill="url(#hot)"/>
   <clipPath id="stripe"><rect x="56" y="141" width="528" height="10" rx="5"/></clipPath>
   <g clip-path="url(#stripe)"><rect class="sheen" x="0" y="130" width="140" height="30" fill="url(#gloss)"/></g>
-  <text x="60" y="194" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="25" fill="#9a9aa8" letter-spacing="1">What the shop has chosen to share</text>
+  <text x="60" y="194" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="25" fill="#9a9aa8" letter-spacing="1">The pages kept for visitors</text>
   <g font-family="JetBrains Mono, Menlo, monospace" font-size="14" fill="#9a9aa8" letter-spacing="2">
     <text x="60" y="232">DESIGN &#183; PRINT &#183; INSTALL &#183; BRAND &#8212; WARMINSTER, PA</text>
     <circle class="dot" cx="1044" cy="227" r="5" fill="#ec4899"/>
