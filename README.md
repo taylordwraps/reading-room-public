@@ -5,7 +5,7 @@
 
 # Taylor'd Wraps · the reading room, for visitors
 
-*What the shop has chosen to share: its welcome, how its pages are read, and the procedures it keeps.*
+*The pages kept for visitors: a welcome, and how this home, a gift from a friend, is looked after.*
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-ec4899?style=flat-square)](https://taylordwraps.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-9d174d?style=flat-square)
