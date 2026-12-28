@@ -7,7 +7,17 @@
 <link rel="icon" href="assets/door/door.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/door/door-180.png">
 <link rel="manifest" href="assets/door/manifest.webmanifest">
-<meta name="description" content="What Taylor'd Wraps has chosen to share: its welcome, how to read, and the procedures it keeps. Members read everything in the private room.">
+<meta name="description" content="The pages kept for visitors in Taylor'd Wraps' home on GitHub, built by a friend as a gift: a welcome, and how the home is looked after.">
+<link rel="canonical" href="https://taylordwraps.github.io/reading-room-public/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://taylordwraps.github.io/reading-room-public/">
+<meta property="og:title" content="The reading room, for visitors · Taylor'd Wraps on GitHub">
+<meta property="og:description" content="The pages kept for visitors: a welcome, and how this home on GitHub is looked after. Built by a friend as a gift.">
+<meta property="og:image" content="https://taylordwraps.github.io/assets/share/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A drawn van in magenta film. Taylor'd Wraps on GitHub: a home for the shop, built by a friend as a gift.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <style>
   :root { --bg:#fff7fb; --card:#ffffff; --ink:#3b0a24; --soft:#7a3b5c; --line:#f5c2dc; --accent:#be185d; --hot:#ec4899; --tint:#fce7f3; --teal:#0f766e; }
@@ -23,7 +33,7 @@
   .lede { color: var(--soft); margin: 0 0 22px; }
   .stripe { height: 6px; width: min(420px, 70%); border-radius: 3px; background: linear-gradient(90deg,#a855f7,#ec4899,#2dd4bf); margin: 0 0 22px; }
   h2 { font-size: 1.15rem; margin: 30px 0 10px; display:flex; align-items:center; gap:.45em; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
   .card h3 { margin: 0 0 4px; font-size: 1rem; display:flex; align-items:center; gap:.45em; }
   .card p { margin: 0; color: var(--soft); font-size: .95rem; }
@@ -46,7 +56,7 @@
 </picture>
 <main>
   <h1>The reading room, for visitors</h1>
-  <p class="lede">What Taylor'd Wraps has chosen to share: a welcome, how its pages are read, and the procedures it keeps. Everything else is read in the private room.</p>
+  <p class="lede">The pages kept for visitors: a welcome, and how this home on GitHub is looked after, step by step. A friend built it for Taylor'd Wraps as <a href="https://taylordwraps.github.io/#gift">a gift, the shop's to change or take down</a>. The shop itself is at <a href="https://taylordwraps.com">taylordwraps.com</a>.</p>
   <div class="stripe" aria-hidden="true"></div>
 
   <div class="grid">
@@ -60,7 +70,7 @@
     </div>
     <div class="card">
       <h3><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /> </svg>  New to GitHub?</h3>
-      <p>Your first hour, step by step, in SOP-COM-001: your own account and password, the invitation, five words, a helper. Listed below once it has arrived.</p>
+      <p>Your first hour, step by step: your own account and password, the invitation, five words, a helper. <a href="https://github.com/taylordwraps/reading-room-public/blob/main/procedures/COM/SOP-COM-001-new-to-github-your-first-hour.md">page</a> · <a href="procedures/pdf/COM/SOP-COM-001-new-to-github-your-first-hour.pdf">PDF</a></p>
     </div>
     <div class="card">
       <h3><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /> </svg>  The two websites</h3>
@@ -79,8 +89,8 @@
   <p class="muted">Every page starts in the private room. An owner lists it; a machine copies only the listed pages, after a tripwire that reads every file, including the words inside each PDF. Nobody edits this site by hand. The rule: a public page is never one that a machine or a person has not read.</p>
 
   <footer>
-    Taylor'd Wraps on GitHub · <a href="https://github.com/taylordwraps">profile</a> · <a href="https://github.com/taylordwraps/reading-room-public">this site's source</a><br>
-    Code MIT, words CC BY-SA 4.0; Taylor'd Wraps' name and marks belong to the shop. Icons: Lucide (ISC). Kept by the drasticstatic lab.
+    <a href="https://taylordwraps.github.io/">The front door</a> · <a href="https://github.com/taylordwraps">Taylor'd Wraps on GitHub</a> · <a href="https://github.com/taylordwraps/reading-room-public">this site's source</a><br>
+    Code MIT, words CC BY-SA 4.0; Taylor'd Wraps' name and marks belong to the shop. Icons: Lucide (ISC). Kept by a friend's lab (drasticstatic), as a gift.
   </footer>
 </main>
 <script>
@@ -134,7 +144,7 @@
       });
       box.appendChild(ul);
     });
-    if (m.generated) { var s = document.createElement('p'); s.className = 'muted'; s.textContent = 'Last copied ' + m.generated + '.'; box.appendChild(s); }
+    if (m.generated) { var s = document.createElement('p'); s.className = 'muted'; var d = new Date(m.generated); s.textContent = 'Last copied ' + (isNaN(d) ? m.generated : d.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })) + '.'; box.appendChild(s); }
   }).catch(function () { /* nothing shared yet: keep the message */ });
 })();
 </script>
