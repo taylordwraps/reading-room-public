@@ -1,3 +1,6 @@
+> **Unofficial: set up by a friend, not by Taylor'd Wraps.** It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. The shop's own site,
+> <https://taylordwraps.com>, is the real one. One word from the shop hands this home over or takes it down.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner/banner-dark.svg">
   <img src="banner/banner-light.svg" alt="Taylor'd Wraps on GitHub: the reading room, for visitors" width="100%">
